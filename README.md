@@ -6,7 +6,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-n%C3%BA%C3%B1ez-092178417/)
 [![GitHub](https://img.shields.io/badge/GitHub-N--Proxy1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/N-Proxy1)
-[![Instagram](https://img.shields.io/badge/Instagram-nproxy.dxd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nproxy.dxd/)
 [![Correo UTEM](https://img.shields.io/badge/Correo-jnunezm%40utem.cl-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jnunezm@utem.cl)
 
 </div>
@@ -26,8 +25,8 @@ Mi objetivo es integrarme a equipos de **Corporate Finance** o **análisis de in
 <div align="center">
 
 ![Excel](https://img.shields.io/badge/Excel-Intermedio-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-Intermedio-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-B%C3%A1sico-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-En_aprendizaje-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-En_aprendizaje-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-En_aprendizaje-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
@@ -63,19 +62,6 @@ Mi objetivo es integrarme a equipos de **Corporate Finance** o **análisis de in
 
 ---
 
-## 📊 Proyectos
-
-> 🚧 **En desarrollo:** estoy construyendo proyectos de análisis financiero con Power BI, SQL, Python y Excel. Los publicaré aquí con su pregunta de negocio, datos, método y conclusiones.
-
-| Área de proyecto | Enfoque | Herramientas |
-|:--|:--|:--|
-| 🧮 Estados financieros | Análisis de razones de liquidez, endeudamiento y rentabilidad | Excel, Python |
-| 🔗 Automatización de datos | Limpieza, cruce y conciliación de datos financieros | SQL, Python |
-| 🏦 Inversiones y automatización | Análisis de desempeño de activos y automatización de su seguimiento y comparación de retornos | Python, Excel |
-| 🛡️ Control de riesgo | Seguimiento de indicadores de riesgo y exposición financiera | Power BI, Excel |
-
----
-
 ## 🎓 Formación y certificaciones
 
 - 🎓 **Ingeniería Comercial**, Universidad Tecnológica Metropolitana (UTEM), en curso
@@ -98,7 +84,6 @@ Si tienes una oportunidad en análisis de datos o finanzas, escríbeme.
 
 <a href="https://www.linkedin.com/in/jonathan-n%C3%BA%C3%B1ez-092178417/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/N-Proxy1"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://www.instagram.com/nproxy.dxd/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
 <a href="mailto:jnunezm@utem.cl"><img src="https://img.shields.io/badge/Correo_UTEM-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
