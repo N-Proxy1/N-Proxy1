@@ -23,7 +23,17 @@
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/05-contacto.svg" width="100%" alt="Contacto: jnunezm@utem.cl, LinkedIn Jonathan Núñez, GitHub N-Proxy1."/>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/05-certificaciones-ia.svg" width="100%" alt="Certificaciones en IA, diciembre 2026: AI Capabilities and Limitations, Claude 101 y Claude Code 101 (Anthropic, Claude Academy); AI Foundations (OpenAI Academy)."/>
+
+<a href="https://academy.claude.com/verify/4645332c9d547158ef7622cb8af225fc"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-capabilities.svg" height="44" alt="Verificar AI Capabilities and Limitations"/></a>&nbsp;
+<a href="https://academy.claude.com/verify/9ce6fdfcd60bfc4d8d2ad5c1a7991db4"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-claude-101.svg" height="44" alt="Verificar Claude 101"/></a>
+<br/>
+<a href="https://academy.claude.com/verify/503dc4987d9819338571ef3a8d8c93ef"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-claude-code-101.svg" height="44" alt="Verificar Claude Code 101"/></a>&nbsp;
+<a href="https://oaiacademy.credential.net/09f45a08-35e6-4ef4-9ebb-aeaa586a59bc"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-ai-foundations.svg" height="44" alt="Verificar AI Foundations"/></a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/06-contacto.svg" width="100%" alt="Contacto: jnunezm@utem.cl, LinkedIn Jonathan Núñez, GitHub N-Proxy1."/>
 
 <a href="mailto:jnunezm@utem.cl"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-correo.svg" height="44" alt="Correo"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/jonathan-n%C3%BA%C3%B1ez-092178417/"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
