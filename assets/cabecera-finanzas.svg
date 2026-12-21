@@ -20,8 +20,6 @@
     </linearGradient>
   </defs>
 
-  <!-- Fondo -->
-  <rect width="1000" height="340" fill="#f1efea"/>
 
   <!-- Tarjeta -->
   <rect x="30" y="28" width="940" height="284" rx="12" fill="#ffffff" filter="url(#sombra)"/>

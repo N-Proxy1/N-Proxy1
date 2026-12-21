@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" width="210" height="48">
+  <defs><linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d4b67a"/><stop offset="1" stop-color="#a8864c"/></linearGradient></defs>
+  <rect x="1" y="1" width="208" height="46" rx="8" fill="#13233a"/>
+  <rect x="1" y="1" width="208" height="46" rx="8" fill="none" stroke="url(#oro)" stroke-opacity="0.6"/>
+  <g transform="translate(30,24)" fill="none" stroke="#d4b67a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-8" y="-8" width="16" height="16" rx="2.5"/><line x1="-4" y1="-1" x2="-4" y2="4.5"/><circle cx="-4" cy="-4" r="0.6" fill="#d4b67a"/><path d="M0 4.5 V-1 M0 1.5 C0 -1.5 4.5 -1.5 4.5 1.5 V4.5"/></g>
+  <text x="52" y="29" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" letter-spacing="1.6">LINKEDIN</text>
+</svg>

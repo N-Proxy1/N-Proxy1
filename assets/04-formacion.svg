@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 402" width="1000" height="402">
+  <defs>
+    <filter id="sombra" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f1c2e" flood-opacity="0.12"/>
+    </filter>
+    <clipPath id="tarjeta"><rect x="30" y="14" width="940" height="366" rx="12"/></clipPath>
+    <radialGradient id="azul" cx="0.15" cy="0.1" r="1.1">
+      <stop offset="0" stop-color="#1b3150"/><stop offset="1" stop-color="#0f1d31"/>
+    </radialGradient>
+    <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d4b67a"/><stop offset="1" stop-color="#a8864c"/>
+    </linearGradient>
+  </defs>
+  <rect x="30" y="14" width="940" height="366" rx="12" fill="#ffffff" filter="url(#sombra)"/>
+  <g clip-path="url(#tarjeta)">
+    <rect x="30" y="14" width="240" height="366" fill="url(#azul)"/>
+    <rect x="270" y="14" width="2.5" height="366" fill="url(#oro)"/>
+  </g>
+  <rect x="44" y="28" width="212" height="338" rx="4" fill="none" stroke="#c2a467" stroke-opacity="0.28"/>
+  <text x="62" y="68" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#d4b67a" letter-spacing="2.4">04</text>
+  <text x="62" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#ffffff">Formación y</text>
+  <text x="62" y="138" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#ffffff">certificaciones</text>
+  <rect x="62" y="158" width="30" height="2" fill="url(#oro)"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="310" y="68" font-size="10.5" fill="#9a8a68" letter-spacing="2.4">GRADO</text>
+    <text x="930" y="68" text-anchor="end" font-size="10.5" fill="#6b7385" letter-spacing="1.8">EN CURSO</text>
+    <text x="310" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#13233a">Ingeniería Comercial</text>
+    <text x="310" y="118" font-size="14.5" fill="#6b7385">Universidad Tecnológica Metropolitana (UTEM)</text>
+    <line x1="310" y1="138" x2="930" y2="138" stroke="#ebe7de"/>
+    <text x="310" y="166" font-size="10.5" fill="#9a8a68" letter-spacing="2.4">CERTIFICACIÓN</text>
+    <text x="930" y="166" text-anchor="end" font-size="10.5" fill="#6b7385" letter-spacing="1.8">COMPLETADO</text>
+    <text x="310" y="194" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#13233a">Análisis de datos</text>
+    <text x="310" y="216" font-size="14.5" fill="#6b7385">Academia IPSDATAX</text>
+    <line x1="310" y1="236" x2="930" y2="236" stroke="#ebe7de"/>
+    <text x="310" y="264" font-size="10.5" fill="#9a8a68" letter-spacing="2.4">CERTIFICACIÓN</text>
+    <text x="930" y="264" text-anchor="end" font-size="10.5" fill="#6b7385" letter-spacing="1.8">COMPLETADO</text>
+    <text x="310" y="292" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#13233a">IA para Excel</text>
+    <text x="310" y="314" font-size="14.5" fill="#6b7385">Academia IPSDATAX</text>
+
+  </g>
+</svg>
