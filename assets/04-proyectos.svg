@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 270" width="1000" height="270">
+  <defs>
+    <filter id="sombra" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f1c2e" flood-opacity="0.12"/>
+    </filter>
+    <clipPath id="tarjeta"><rect x="30" y="14" width="940" height="234" rx="12"/></clipPath>
+    <radialGradient id="azul" cx="0.15" cy="0.1" r="1.1">
+      <stop offset="0" stop-color="#1b3150"/><stop offset="1" stop-color="#0f1d31"/>
+    </radialGradient>
+    <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d4b67a"/><stop offset="1" stop-color="#a8864c"/>
+    </linearGradient>
+  </defs>
+  <rect x="30" y="14" width="940" height="234" rx="12" fill="#ffffff" filter="url(#sombra)"/>
+  <g clip-path="url(#tarjeta)">
+    <rect x="30" y="14" width="240" height="234" fill="url(#azul)"/>
+    <rect x="270" y="14" width="2.5" height="234" fill="url(#oro)"/>
+  </g>
+  <rect x="44" y="28" width="212" height="206" rx="4" fill="none" stroke="#c2a467" stroke-opacity="0.28"/>
+  <text x="62" y="68" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#d4b67a" letter-spacing="2.4">04</text>
+  <text x="62" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#ffffff">Proyectos</text>
+  <rect x="62" y="126" width="30" height="2" fill="url(#oro)"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="310" y="68" font-size="10.5" fill="#9a8a68" letter-spacing="2.4">PRÓXIMAMENTE</text>
+    <rect x="310.0" y="88" width="196.0" height="130" rx="10" fill="#faf9f6" stroke="#d9d2c2" stroke-dasharray="6 5"/>
+    <circle cx="408.0" cy="153" r="15" fill="none" stroke="#c9bfa8"/>
+    <path d="M408.0 147 V159 M402.0 153 H414.0" stroke="#c9bfa8" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="522.0" y="88" width="196.0" height="130" rx="10" fill="#faf9f6" stroke="#d9d2c2" stroke-dasharray="6 5"/>
+    <circle cx="620.0" cy="153" r="15" fill="none" stroke="#c9bfa8"/>
+    <path d="M620.0 147 V159 M614.0 153 H626.0" stroke="#c9bfa8" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="734.0" y="88" width="196.0" height="130" rx="10" fill="#faf9f6" stroke="#d9d2c2" stroke-dasharray="6 5"/>
+    <circle cx="832.0" cy="153" r="15" fill="none" stroke="#c9bfa8"/>
+    <path d="M832.0 147 V159 M826.0 153 H838.0" stroke="#c9bfa8" stroke-width="1.6" stroke-linecap="round"/>
+
+  </g>
+</svg>

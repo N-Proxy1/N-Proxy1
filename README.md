@@ -14,7 +14,9 @@
 
 <img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/03-experiencia.svg" width="100%" alt="Experiencia: práctica profesional en Teck Resources Limited, área de Finanzas, febrero 2026. Conciliación de facturas de tarjetas de crédito, revisión de documentos previa a su carga al sistema y apoyo en la elaboración de los Estados Financieros."/>
 
-<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/04-formacion.svg" width="100%" alt="Formación: Ingeniería Comercial en la UTEM (en curso). Certificaciones de Análisis de datos e IA para Excel, Academia IPSDATAX."/>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/04-proyectos.svg" width="100%" alt="Proyectos: próximamente."/>
+
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/05-formacion.svg" width="100%" alt="Formación: Ingeniería Comercial en la UTEM (en curso). Certificaciones de Análisis de datos e IA para Excel, Academia IPSDATAX."/>
 
 <table>
 <tr>
@@ -23,7 +25,7 @@
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/05-certificaciones-ia.svg" width="100%" alt="Certificaciones en IA, diciembre 2026: AI Capabilities and Limitations, Claude 101 y Claude Code 101 (Anthropic, Claude Academy); AI Foundations (OpenAI Academy)."/>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/06-certificaciones-ia.svg" width="100%" alt="Certificaciones en IA, diciembre 2026: AI Capabilities and Limitations, Claude 101 y Claude Code 101 (Anthropic, Claude Academy); AI Foundations (OpenAI Academy)."/>
 
 <a href="https://academy.claude.com/verify/4645332c9d547158ef7622cb8af225fc"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-capabilities.svg" height="44" alt="Verificar AI Capabilities and Limitations"/></a>&nbsp;
 <a href="https://academy.claude.com/verify/9ce6fdfcd60bfc4d8d2ad5c1a7991db4"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-claude-101.svg" height="44" alt="Verificar Claude 101"/></a>
@@ -44,7 +46,7 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/06-contacto.svg" width="100%" alt="Contacto: jnunezm@utem.cl, LinkedIn Jonathan Núñez, GitHub N-Proxy1."/>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/07-contacto.svg" width="100%" alt="Contacto: jnunezm@utem.cl, LinkedIn Jonathan Núñez, GitHub N-Proxy1."/>
 
 <a href="mailto:jnunezm@utem.cl"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-correo.svg" height="44" alt="Correo"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/jonathan-n%C3%BA%C3%B1ez-092178417/"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
