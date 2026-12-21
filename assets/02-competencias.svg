@@ -10,8 +10,19 @@
     <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#d4b67a"/><stop offset="1" stop-color="#a8864c"/>
     </linearGradient>
+      <filter id="halo" x="-6%" y="-18%" width="112%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#d4b67a" flood-opacity="0.30" result="oro"/>
+      <feDropShadow in="SourceGraphic" dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.22" result="sombra"/>
+      <feMerge><feMergeNode in="oro"/><feMergeNode in="sombra"/></feMerge>
+    </filter>
+    <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecd398" stop-opacity="0.95"/>
+      <stop offset="0.3" stop-color="#d4b67a" stop-opacity="0.12"/>
+      <stop offset="0.7" stop-color="#d4b67a" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ecd398" stop-opacity="0.9"/>
+    </linearGradient>
   </defs>
-  <rect x="30" y="14" width="940" height="300" rx="12" fill="#ffffff" filter="url(#sombra)"/>
+  <rect x="30" y="14" width="940" height="300" rx="12" fill="#ffffff" filter="url(#halo)"/>
   <g clip-path="url(#tarjeta)">
     <rect x="30" y="14" width="240" height="300" fill="url(#azul)"/>
     <rect x="270" y="14" width="2.5" height="300" fill="url(#oro)"/>
@@ -55,7 +66,7 @@
     <rect x="660" y="88" width="4" height="196" fill="url(#oro)"/>
     <text x="686" y="138" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#ffffff">Inglés</text>
     <rect x="686" y="154" width="92" height="24" rx="12" fill="url(#oro)" stroke="none"/>
-    <text x="732.0" y="170" text-anchor="middle" font-size="10.5" font-weight="600" fill="#13233a" letter-spacing="1.4">BILINGÜE</text>
+    <text x="732.0" y="170" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0f1d31" letter-spacing="1.4">BILINGÜE</text>
     <text font-size="14.5" fill="#dde3ec">
       <tspan x="686" y="214">Comunicación profesional</tspan>
       <tspan x="686" y="236">fluida, tanto escrita como</tspan>
@@ -63,4 +74,5 @@
     </text>
 
   </g>
+  <rect x="30" y="14" width="940" height="300" rx="12" fill="none" stroke="url(#borde)" stroke-width="1.5"/>
 </svg>

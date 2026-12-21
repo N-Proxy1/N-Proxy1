@@ -10,8 +10,19 @@
     <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#d4b67a"/><stop offset="1" stop-color="#a8864c"/>
     </linearGradient>
+      <filter id="halo" x="-6%" y="-18%" width="112%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#d4b67a" flood-opacity="0.30" result="oro"/>
+      <feDropShadow in="SourceGraphic" dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.22" result="sombra"/>
+      <feMerge><feMergeNode in="oro"/><feMergeNode in="sombra"/></feMerge>
+    </filter>
+    <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecd398" stop-opacity="0.95"/>
+      <stop offset="0.3" stop-color="#d4b67a" stop-opacity="0.12"/>
+      <stop offset="0.7" stop-color="#d4b67a" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ecd398" stop-opacity="0.9"/>
+    </linearGradient>
   </defs>
-  <rect x="30" y="14" width="940" height="261" rx="12" fill="#ffffff" filter="url(#sombra)"/>
+  <rect x="30" y="14" width="940" height="261" rx="12" fill="#ffffff" filter="url(#halo)"/>
   <g clip-path="url(#tarjeta)">
     <rect x="30" y="14" width="240" height="261" fill="url(#azul)"/>
     <rect x="270" y="14" width="2.5" height="261" fill="url(#oro)"/>
@@ -41,4 +52,5 @@
     </g>
 
   </g>
+  <rect x="30" y="14" width="940" height="261" rx="12" fill="none" stroke="url(#borde)" stroke-width="1.5"/>
 </svg>
