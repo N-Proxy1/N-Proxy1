@@ -31,6 +31,17 @@
 <a href="https://academy.claude.com/verify/503dc4987d9819338571ef3a8d8c93ef"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-claude-code-101.svg" height="44" alt="Verificar Claude Code 101"/></a>&nbsp;
 <a href="https://oaiacademy.credential.net/09f45a08-35e6-4ef4-9ebb-aeaa586a59bc"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-ai-foundations.svg" height="44" alt="Verificar AI Foundations"/></a>
 
+<table>
+<tr>
+<td align="center"><img width="400" alt="Insignia AI Capabilities and Limitations, Claude Academy" src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/cert-ai-capabilities.png" /><br/><sub>AI Capabilities and Limitations · Claude Academy</sub></td>
+<td align="center"><img width="400" alt="Insignia Claude 101, Claude Academy" src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/cert-claude-101.png" /><br/><sub>Claude 101 · Claude Academy</sub></td>
+</tr>
+<tr>
+<td align="center"><img width="400" alt="Insignia Claude Code 101, Claude Academy" src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/cert-claude-code-101.png" /><br/><sub>Claude Code 101 · Claude Academy</sub></td>
+<td align="center"><img height="273" alt="Insignia AI Foundations, OpenAI Academy" src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/cert-ai-foundations.png" /><br/><sub>AI Foundations · OpenAI Academy</sub></td>
+</tr>
+</table>
+
 <br/><br/>
 
 <img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/06-contacto.svg" width="100%" alt="Contacto: jnunezm@utem.cl, LinkedIn Jonathan Núñez, GitHub N-Proxy1."/>
