@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/cabecera-finanzas-dark.svg"/><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/cabecera-finanzas.svg" width="100%" alt="Jonathan Núñez · Ingeniería Comercial · Especialización en Finanzas · UTEM, Santiago de Chile"/></picture>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/cabecera-finanzas.svg" width="100%" alt="Jonathan Núñez · Ingeniería Comercial · Especialización en Finanzas · UTEM, Santiago de Chile"/>
 
 <a href="mailto:jnunezm@utem.cl"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-correo.svg" height="44" alt="Correo"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/jonathan-n%C3%BA%C3%B1ez-092178417/"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
@@ -8,15 +8,15 @@
 
 <br/><br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/01-sobre-mi-dark.svg"/><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/01-sobre-mi.svg" width="100%" alt="Sobre mí: estudiante de Ingeniería Comercial con especialización en Finanzas en la UTEM, interesado en el análisis de datos aplicado a decisiones financieras. Objetivo: integrarse a equipos de Corporate Finance o análisis de inversiones."/></picture>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/01-sobre-mi.svg" width="100%" alt="Sobre mí: estudiante de Ingeniería Comercial con especialización en Finanzas en la UTEM, interesado en el análisis de datos aplicado a decisiones financieras. Objetivo: integrarse a equipos de Corporate Finance o análisis de inversiones."/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/02-competencias-dark.svg"/><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/02-competencias.svg" width="100%" alt="Competencias: Excel intermedio; Power BI, SQL y Python en aprendizaje; inglés bilingüe."/></picture>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/02-competencias.svg" width="100%" alt="Competencias: Excel intermedio; Power BI, SQL y Python en aprendizaje; inglés bilingüe."/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/03-experiencia-dark.svg"/><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/03-experiencia.svg" width="100%" alt="Experiencia: práctica profesional en Teck Resources Limited, área de Finanzas, febrero 2026. Conciliación de facturas de tarjetas de crédito, revisión de documentos previa a su carga al sistema y apoyo en la elaboración de los Estados Financieros."/></picture>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/03-experiencia.svg" width="100%" alt="Experiencia: práctica profesional en Teck Resources Limited, área de Finanzas, febrero 2026. Conciliación de facturas de tarjetas de crédito, revisión de documentos previa a su carga al sistema y apoyo en la elaboración de los Estados Financieros."/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/04-proyectos-dark.svg"/><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/04-proyectos.svg" width="100%" alt="Proyectos: próximamente."/></picture>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/04-proyectos.svg" width="100%" alt="Proyectos: próximamente."/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/05-formacion-dark.svg"/><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/05-formacion.svg" width="100%" alt="Formación: Ingeniería Comercial en la UTEM (en curso). Certificaciones de Análisis de datos e IA para Excel, Academia IPSDATAX."/></picture>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/05-formacion.svg" width="100%" alt="Formación: Ingeniería Comercial en la UTEM (en curso). Certificaciones de Análisis de datos e IA para Excel, Academia IPSDATAX."/>
 
 <table>
 <tr>
@@ -25,7 +25,7 @@
 </tr>
 </table>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/06-certificaciones-ia-dark.svg"/><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/06-certificaciones-ia.svg" width="100%" alt="Certificaciones en IA, diciembre 2026: AI Capabilities and Limitations, Claude 101 y Claude Code 101 (Anthropic, Claude Academy); AI Foundations (OpenAI Academy)."/></picture>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/06-certificaciones-ia.svg" width="100%" alt="Certificaciones en IA, diciembre 2026: AI Capabilities and Limitations, Claude 101 y Claude Code 101 (Anthropic, Claude Academy); AI Foundations (OpenAI Academy)."/>
 
 <a href="https://academy.claude.com/verify/4645332c9d547158ef7622cb8af225fc"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-capabilities.svg" height="44" alt="Verificar AI Capabilities and Limitations"/></a>&nbsp;
 <a href="https://academy.claude.com/verify/9ce6fdfcd60bfc4d8d2ad5c1a7991db4"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-ver-claude-101.svg" height="44" alt="Verificar Claude 101"/></a>
@@ -46,7 +46,7 @@
 
 <br/><br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/07-contacto-dark.svg"/><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/07-contacto.svg" width="100%" alt="Contacto: jnunezm@utem.cl, LinkedIn Jonathan Núñez, GitHub N-Proxy1."/></picture>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/07-contacto.svg" width="100%" alt="Contacto: jnunezm@utem.cl, LinkedIn Jonathan Núñez, GitHub N-Proxy1."/>
 
 <a href="mailto:jnunezm@utem.cl"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-correo.svg" height="44" alt="Correo"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/jonathan-n%C3%BA%C3%B1ez-092178417/"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
