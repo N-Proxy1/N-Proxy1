@@ -55,7 +55,7 @@
     <rect x="660" y="88" width="4" height="196" fill="url(#oro)"/>
     <text x="686" y="138" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#ffffff">Inglés</text>
     <rect x="686" y="154" width="92" height="24" rx="12" fill="url(#oro)" stroke="none"/>
-    <text x="732.0" y="170" text-anchor="middle" font-size="10.5" font-weight="600" fill="#13233a" letter-spacing="1.4">BILINGÜE</text>
+    <text x="732.0" y="170" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0f1d31" letter-spacing="1.4">BILINGÜE</text>
     <text font-size="14.5" fill="#dde3ec">
       <tspan x="686" y="214">Comunicación profesional</tspan>
       <tspan x="686" y="236">fluida, tanto escrita como</tspan>
