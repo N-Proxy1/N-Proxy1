@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/01-sobre-mi.svg?v=19" width="100%" alt="Sobre mí: estudiante de Ingeniería Comercial con especialización en Finanzas en la UTEM, interesado en el análisis de datos aplicado a decisiones financieras. Objetivo: integrarse a equipos de Corporate Finance o análisis de inversiones."/>
 
-<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/02-competencias.svg?v=20" width="100%" alt="Competencias: Excel intermedio; Power BI, SQL y Python en aprendizaje; inglés avanzado."/>
+<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/02-competencias.svg?v=21" width="100%" alt="Competencias: Excel intermedio-avanzado; Power BI, SQL y Python en aprendizaje; inglés avanzado."/>
 
 <img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/03-experiencia.svg?v=19" width="100%" alt="Experiencia: práctica profesional en Teck Resources Limited, área de Finanzas, febrero 2026. Conciliación de facturas de tarjetas de crédito, revisión de documentos previa a su carga al sistema y apoyo en la elaboración de los Estados Financieros."/>
 
