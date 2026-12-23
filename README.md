@@ -14,7 +14,9 @@
 
 <img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/03-experiencia.svg?v=19" width="100%" alt="Experiencia: práctica profesional en Teck Resources Limited, área de Finanzas, febrero 2026. Conciliación de facturas de tarjetas de crédito, revisión de documentos previa a su carga al sistema y apoyo en la elaboración de los Estados Financieros."/>
 
-<img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/04-proyectos.svg?v=19" width="100%" alt="Proyectos: próximamente."/>
+<a href="https://github.com/N-Proxy1/dashboard-financiero"><img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/04-proyectos.svg?v=20" width="100%" alt="Proyectos: dashboard financiero en Power BI, con DAX y Power Query."/></a>
+
+<a href="https://github.com/N-Proxy1/dashboard-financiero"><img src="https://raw.githubusercontent.com/N-Proxy1/dashboard-financiero/main/dashboard.jpg" width="90%" alt="Dashboard financiero ejecutivo en Power BI: indicadores, evolución mensual, real contra presupuesto, gastos por centro de costo y estado de resultados."/></a>
 
 <img src="https://raw.githubusercontent.com/N-Proxy1/N-Proxy1/main/assets/05-formacion.svg?v=19" width="100%" alt="Formación: Ingeniería Comercial en la UTEM (en curso). Certificaciones de Análisis de datos e IA para Excel, Academia IPSDATAX."/>
 
